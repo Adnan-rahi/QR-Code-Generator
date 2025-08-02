@@ -1,6 +1,16 @@
+You can easily create a QR code from your URLs and use it everywhere to ease your life. 
+Also, email generation functionality is included in this app. Just put the email of the receiver, type email, scan the code you will be redirected to send the email.
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
+
+Clone the repo.
+
+npm install
+# or
+yarn
 
 First, run the development server:
 
